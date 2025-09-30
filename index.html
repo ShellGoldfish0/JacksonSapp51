@@ -7,41 +7,59 @@
   <style>
     body {
       font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 50px;
       background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
     }
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      max-width: 500px;
+    header {
+      text-align: center;
+      padding: 30px 20px 10px;
+      background: #0366d6;
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    header p {
+      margin: 5px 0 0;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
       margin: auto;
     }
-    h1 {
-      margin-bottom: 10px;
+    .pdf-container {
+      width: 100%;
+      height: 85vh;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     }
-    a.button {
-      display: inline-block;
-      margin-top: 20px;
+    .button {
+      display: block;
+      text-align: center;
+      margin: 20px auto;
       padding: 12px 20px;
       background: #0366d6;
       color: white;
       text-decoration: none;
       border-radius: 6px;
       font-weight: bold;
+      width: fit-content;
     }
-    a.button:hover {
+    .button:hover {
       background: #024ea2;
     }
   </style>
 </head>
 <body>
-  <div class="card">
+  <header>
     <h1>Jackson Sapp</h1>
-    <p>Resume (PDF available below)</p>
-    <a class="button" href="Jackson_Sapp_Resume_Sep25.pdf" target="_blank">View / Download Resume</a>
-  </div>
+    <p>Resume</p>
+  </header>
+  <main>
+    <iframe class="pdf-container" src="Jackson_Sapp_Resume_Sep25.pdf"></iframe>
+    <a class="button" href="Jackson_Sapp_Resume_Sep25.pdf" target="_blank">Download PDF</a>
+  </main>
 </body>
 </html>
